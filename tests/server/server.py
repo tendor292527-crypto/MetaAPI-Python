@@ -1,7 +1,9 @@
 from utilmeta import UtilMeta
 from utilmeta.conf import Env
+# import starlette
 # import fastapi
 # import django
+# import sanic
 import sys
 
 
@@ -60,7 +62,8 @@ class RootAPI(api.API):
 service.mount(RootAPI, route='/api')
 # app = service.application()
 
+
 if __name__ == '__main__':
-    import django
-    service.set_backend(django)
+    import starlette
+    service.set_backend(starlette)
     service.run()
