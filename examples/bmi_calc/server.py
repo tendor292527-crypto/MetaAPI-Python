@@ -6,6 +6,7 @@ import flask
 
 service = UtilMeta(
     __name__,
+    name='bmi',
     backend=flask,
     port=8001
 )
